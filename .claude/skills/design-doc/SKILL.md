@@ -2,7 +2,7 @@
 name: design-doc
 description: Create a design document following the konko-ai development lifecycle — use when asked to design a feature or change ("let's write a design doc for X"). Works in any konko-ai repo.
 ---
-<!-- vendored from engineering@4e72116 — edit the source, not this copy -->
+<!-- vendored from engineering@126953c — edit the source, not this copy -->
 
 # /design-doc — create a design document
 
@@ -23,5 +23,5 @@ State-machine position: after the product spec (if any), before the exec plan. T
 
 ## Postconditions
 
-- The doc exists as **Draft**. Only a human flips it to **Approved** — never do it yourself, and never start implementation or an exec plan from a Draft. A material edit to an Approved doc reverts its status to `Draft` for re-approval.
+- The doc exists as **Draft**. It becomes **Approved** the moment a human instructs the work forward ("write the exec plan", "start implementing", "approved") — flip it yourself then, and record `**Approved:** <YYYY-MM-DD> by <handle> — <the instruction>` in the header so the authorization is auditable. Never approve on your own initiative or in an unattended run, and never plan or implement from a doc carrying neither an approval nor a recorded skip-design decision. A material edit to an Approved doc reverts it to `Draft` until the next explicit go-ahead.
 - Next verb, typically in a fresh session once Approved: `/exec-plan <design-doc>`.

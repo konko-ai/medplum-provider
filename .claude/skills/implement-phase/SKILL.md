@@ -2,7 +2,7 @@
 name: implement-phase
 description: Implement one phase of an active execution plan, or resume work on one, following the konko-ai development lifecycle — use when asked to implement a phase ("implement phase 3 of <plan>") or to continue ("continue the plan", "pick up where we left off"). Works in any konko-ai repo.
 ---
-<!-- vendored from engineering@4e72116 — edit the source, not this copy -->
+<!-- vendored from engineering@126953c — edit the source, not this copy -->
 
 # /implement-phase — implement one phase of an exec plan
 

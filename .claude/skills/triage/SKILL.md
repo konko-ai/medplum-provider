@@ -2,7 +2,7 @@
 name: triage
 description: Triage one inbox item through the konko-ai development lifecycle — use when asked to triage an item in docs/inbox/ ("let's triage <item>"). Produces a written routing verdict, not an implementation. Works in any konko-ai repo.
 ---
-<!-- vendored from engineering@4e72116 — edit the source, not this copy -->
+<!-- vendored from engineering@126953c — edit the source, not this copy -->
 
 # /triage — triage one inbox item
 

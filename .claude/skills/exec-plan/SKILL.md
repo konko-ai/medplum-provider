@@ -2,7 +2,7 @@
 name: exec-plan
 description: Create a phased execution plan from an Approved design document, following the konko-ai development lifecycle — use when asked to plan implementation ("let's write an exec plan for <design doc>"). Not for resuming implementation of an existing plan — that's /implement-phase. Works in any konko-ai repo.
 ---
-<!-- vendored from engineering@4e72116 — edit the source, not this copy -->
+<!-- vendored from engineering@126953c — edit the source, not this copy -->
 
 # /exec-plan — create an execution plan
 
@@ -11,7 +11,7 @@ State-machine position: after design-doc approval, before implementation. The ru
 ## Preconditions — validate before writing
 
 1. Locate the design doc (named in the request, or the obvious recent Draft/Approved in `docs/design-docs/`).
-2. **Verify `**Status:** Approved`.** If it is Draft, stop and report — an exec plan from an unapproved design is a lifecycle violation. (Exception: a deliberate skip-design decision, recorded either by the triage ready-to-plan path — the inbox item's `status: planning` — or, for direct requests, by a `Design: deliberately skipped — <reason>` line in the plan header.)
+2. **Establish approval.** If the doc is already `Approved`, proceed. If it is `Draft` and a human asked for this plan, **that request is the approval**: flip the doc to `Approved` with the `**Approved:** <date> by <handle> — <the instruction>` line, then plan. Stop and report only when nothing authorizes the design — a Draft with no instruction to proceed, e.g. an unattended run. (Exception: a deliberate skip-design decision, recorded either by the triage ready-to-plan path — the inbox item's `status: planning` — or, for direct requests, by a `Design: deliberately skipped — <reason>` line in the plan header.)
 3. Check `docs/exec-plans/active/` for an existing plan covering the same design — extend it rather than duplicating.
 
 ## Steps
